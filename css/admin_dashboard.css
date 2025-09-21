@@ -1,0 +1,54 @@
+body {
+    background-color: rgb(245, 245, 245);
+    font-family: Arial, sans-serif;
+  }
+  
+  /* Navbar */
+  .navbar {
+    padding: 12px 20px;
+  }
+  .navbar-brand {
+    font-weight: bold;
+  }
+  .navbar-nav .nav-link.active {
+    background-color: rgb(50, 150, 250);
+    border-radius: 5px;
+    color: white !important;
+    padding: 8px 15px;
+  }
+  
+  /* Dashboard Cards */
+  .dashboard-card {
+    background-color: white;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+  }
+  .dashboard-card:hover {
+    transform: translateY(-5px);
+  }
+  .icon {
+    font-size: 40px;
+    color: rgb(50, 150, 250);
+    margin-bottom: 10px;
+  }
+  
+  /* Buttons */
+  .btn-outline-primary {
+    color: rgb(0, 123, 255);
+    border-color: rgb(0, 123, 255);
+    transition: background 0.3s ease;
+  }
+  .btn-outline-primary:hover {
+    background-color: rgb(0, 123, 255);
+    color: white;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .dashboard-card {
+      margin-bottom: 15px;
+    }
+  }

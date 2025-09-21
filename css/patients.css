@@ -1,0 +1,72 @@
+body {
+    background-color: #f8f9fa;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    padding: 15px;
+}
+
+.search-input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.card{
+    margin-top: 120px;
+}
+
+.patients-table {
+    width: 100%;
+    background: white;
+    border-radius: 5px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+    border-collapse: collapse;
+}
+
+.patients-table th, .patients-table td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+.patients-table th {
+    background-color: rgb(6, 122, 247);
+    color: white;
+}
+
+.patients-table tr:hover {
+    background-color: rgb(6, 122, 247);;
+}
+
+.view-btn, .edit-btn, .add-btn {
+    border: none;
+    padding: 8px 12px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.view-btn {
+    background-color: rgb(18, 163, 163);
+    color: white;
+}
+
+.edit-btn {
+    background-color: rgb(193, 193, 52);
+    color: black;
+}
+
+.add-btn {
+    background-color: rgb(29, 165, 50);
+    color: white;
+    display: block;
+    margin-top: 15px;
+    padding: 10px 20px;
+}
+.add{
+    margin-top: 20px;
+}

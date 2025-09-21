@@ -1,0 +1,54 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.navbar-nav .nav-link.active {
+    background-color: rgb(50, 150, 250);
+    border-radius: 5px;
+    color: white ;
+ 
+}
+.top{
+    padding-top: 80px;
+}
+.dashboard-card {
+    background-color: rgb(240, 240, 240);
+    border-radius: 8px;
+    padding: 20px;
+    transition: 0.3s;
+    margin: 20px;
+}
+
+p, h5{
+    text-align: center;
+}
+
+.dashboard-card:hover {
+    background-color: rgb(220, 220, 220);
+}
+
+.icon {
+    font-size: 40px;
+    color: rgb(50, 150, 250);
+    margin-bottom: 10px;
+}
+
+.mode{
+    margin-top: 100px;
+}
+
+
+@media (max-width: 768px) {
+    .dashboard-card {
+        margin-bottom: 20px;
+    }
+
+    .navbar-nav {
+        text-align: center;
+    }
+
+    .navbar-nav .nav-item {
+        display: block;
+        margin: 5px;
+    }
+}

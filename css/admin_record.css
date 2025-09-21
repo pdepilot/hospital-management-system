@@ -1,0 +1,77 @@
+/* General Styles */
+body {
+    background-color: rgb(245, 245, 245);
+    font-family: Arial, sans-serif;
+  }
+  
+  /* Custom Navbar */
+  .custom-navbar {
+    background-color: rgb(0, 123, 255); /* Primary background */
+    padding: 10px 20px;
+  }
+  .custom-navbar .navbar-brand {
+    font-weight: bold;
+    color: white;
+  }
+  .custom-navbar .nav-link {
+    color: white;
+    margin-left: 15px;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+  }
+  .custom-navbar .nav-link:hover,
+  .custom-navbar .nav-link.active {
+    background-color: rgb(0, 90, 200);
+  }
+  
+  /* Table Styling */
+  .table-responsive {
+    margin-top: 20px;
+  }
+  .table {
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .table th,
+  .table td {
+    padding: 10px;
+    vertical-align: middle;
+  }
+  .table-primary {
+    background-color: rgb(0, 123, 255);
+    color: white;
+  }
+  
+  /* Status Badges */
+  .status {
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+  }
+  .status.active {
+    background-color: rgb(0, 180, 0);
+    color: white;
+  }
+  .status.inactive {
+    background-color: rgb(180, 0, 0);
+    color: white;
+  }
+  
+  /* Back Button */
+  .btn-secondary {
+    background-color: rgb(108, 117, 125);
+    border: none;
+  }
+  .btn-secondary:hover {
+    background-color: rgb(85, 92, 97);
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .table th, .table td {
+      padding: 8px;
+      font-size: 14px;
+    }
+  }

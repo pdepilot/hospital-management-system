@@ -1,0 +1,50 @@
+body{
+    background-color: rgb(217, 227, 245);
+}
+.none{
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(../img/home.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.container{
+    margin-top: 250px;
+    border-radius: 10px;
+    
+}
+.col-md-12{
+    padding: 30px;
+    
+}
+.page{
+    background-image: url(../img/cloud.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 90vh;
+    margin: 40px;
+
+}
+.login{
+    height: 250px;
+    padding: 30px;
+}
+.main{
+    background: linear-gradient( rgb(99, 170, 224) 0%, rgb(167, 211, 245)35%, rgb(231, 235, 240)100%);
+    margin-top: 150px;
+    box-shadow: 5px 5px 5px rgb(246, 246, 248);
+}
+.button button{
+    background-color: black;
+    color: white;
+    font-weight: bold;
+}
+.first-line span, .fa-hospital{
+    font-size: 30px;
+    font-weight: bold;
+    padding-left: 10px;
+
+}
+.btn{
+    width: 400px;
+}
+

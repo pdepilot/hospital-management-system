@@ -1,0 +1,83 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctors Dashboard</title>
+    <link rel="stylesheet" href="../dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/new_input.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="receptionist.html">Toria's Hospital System</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="dashboard.html"><span class="fas fa-home"></span> Dashboard</a></lspan>
+                    <li class="nav-item"><a class="nav-link" href="appointment.html"><span class="fas fa-calendar-check"></span> Appointments</a></lspan>
+                    <li class="nav-item"><a class="nav-link" href="patients.html"><span class="fas fa-users"></span> Patients</a></lspan>
+                    <li class="nav-item">
+                        <a class="nav-link text-danger" href="#" data-bs-toggle="modal" data-bs-target="#logoutModal"><span class="fas fa-sign-out-alt"></span> Logout</a></span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <a href="dashboard.html" class="back-link">
+            <span class="fas fa-arrow-left"></span> Back to Dashboard
+        </a>
+    </div>
+
+    <div class="container mt-4">
+        <div class="form-container">
+            <h2 class="text-center">Enter Patient's Signs & Symptoms</h2>
+            <form>
+                <div class="input-group">
+                    <label>Patient ID:</label>
+                    <input type="text" placeholder="Enter patient ID">
+                </div>
+                <div class="input-group">
+                    <label>Patient Name:</label>
+                    <input type="text" placeholder="Enter patient name">
+                </div>
+                <div class="input-group">
+                    <label>Age:</label>
+                    <input type="number" placeholder="Enter age">
+                </div>
+                <div class="input-group">
+                    <label>Symptoms:</label>
+                    <input type="text" placeholder="Enter symptoms">
+                </div>
+                <button class="submit-btn">
+                    <a href="dashboard.html">Submit</a>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    
+    <div class="modal fade" id="logoutModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Confirm Logout</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Are you sure you want to log out?</p>
+                </div>
+                <div class="modal-footer">
+                    <a href="../index.html" class="btn btn-danger">Logout</a>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="../dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/all.js"></script>
+</html>

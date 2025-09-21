@@ -1,0 +1,117 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin</title>
+    <link rel="stylesheet" href="../dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/systems.css">
+</head>
+<body>
+    <div class="container mt-4">
+        <h2 class="text-center">System Logs</h2>
+
+        <div class="row mt-4">
+            <div class="col-md-3">
+                <div class="card stats-card bg-primary text-white">
+                    <div class="card-body">
+                        <h5>Total Logs</h5>
+                        <p>1,245</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card stats-card bg-primary text-white">
+                    <div class="card-body">
+                        <h5>Admin Actions</h5>
+                        <p>320</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card stats-card bg-primary text-white">
+                    <div class="card-body">
+                        <h5>Failed Logins</h5>
+                        <p>15</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card stats-card bg-primary text-white">
+                    <div class="card-body">
+                        <h5>Successful Logins</h5>
+                        <p>910</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="filter-section mt-4">
+            <h5>Filter Logs</h5>
+            <div class="row">
+                <div class="col-md-3">
+                    <input type="date" class="form-control" placeholder="Start Date">
+                </div>
+                <div class="col-md-3">
+                    <input type="date" class="form-control" placeholder="End Date">
+                </div>
+                <!-- <div class="col-md-3">
+                    <select class="form-control">
+                        <option selected>User Role</option>
+                        <option>Admin</option>
+                        <option>Doctor</option>
+                        <option>Nurse</option>
+                        <option>Receptionist</option>
+                    </select>
+                </div> -->
+                <div class="col-md-3">
+                    <button class="btn btn-primary">Apply Filter</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="table-responsive mt-4">
+            <table class="table table-striped">
+                <thead>
+                    <tr class="bg-secondary text-white">
+                        <th>Timestamp</th>
+                        <th>User Role</th>
+                        <th>Username</th>
+                        <th>Activity</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2025-03-12 08:15</td>
+                        <td>Doctor</td>
+                        <td>Dr. James</td>
+                        <td>Viewed Patient Report</td>
+                        <td class="text-success">Success</td>
+                    </tr>
+                    <tr>
+                        <td>2025-03-12 09:30</td>
+                        <td>Admin</td>
+                        <td>Admin1</td>
+                        <td>Deleted a User</td>
+                        <td class="text-danger">Failed</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    
+        <div class="mt-3 d-flex justify-content-center">
+            <!-- <button class="btn btn-secondary me-2">Export CSV</button> -->
+            <button class="btn btn-secondary">Print Logs</button>
+        </div>
+
+        <div class="text-center mt-4">
+            <a href="dashboard.html" class="btn btn-secondary">
+                <span class="fas fa-arrow-left"></span> Back to Dashboard
+            </a>
+        </div>
+    </div>
+</body>
+<script src="../dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/all.js"></script>
+</html>

@@ -1,0 +1,118 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin</title>
+    <link rel="stylesheet" href="../dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/admin_manage.css">
+</head>
+<body>  
+    <div class="container">
+        <h2 class="text-center">User Management</h2>
+        <button class="btn btn-primary mb-3" data-bs-toggle="modal" data-bs-target="#addUserModal">
+            <span class="fa fa-user-plus"></span> Add New User
+        </button>
+
+        <div class="table-responsive">
+            <table class="table table-striped table-bordered">
+                <thead class="bg-primary">
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Role</th>
+                        <th>Email</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>001</td>
+                        <td>Dr. Benson Igwe</td>
+                        <td>Doctor</td>
+                        <td>ben@gmail.com</td>
+                        <td>
+                            <button class="btn btn-secondary btn-sm"><span class="fa fa-edit"></span> Edit</button>
+                            <button class="btn btn-danger btn-sm"><span class="fa fa-trash"></span> Remove</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>002</td>
+                        <td>Nurse Iwunze Jennifer</td>
+                        <td>Nurse</td>
+                        <td>jen@yahoo.com</td>
+                        <td>
+                            <button class="btn btn-secondary btn-sm"><span class="fa fa-edit"></span> Edit</button>
+                            <button class="btn btn-danger btn-sm"><span class="fa fa-trash"></span> Remove</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="back-btn-container text-center mt-5 ">
+        <a href="dashboard.html" class="btn-back text-decoration-none">
+          <span class="fas fa-arrow-left"></span> Back 
+        </a>
+      </div>
+    </div>
+
+    <div class="modal fade" id="addUserModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Add New User</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label">Full Name</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Role</label>
+                            <select class="form-select" required>
+                                <option>Doctor</option>
+                                <option>Nurse</option>
+                                <option>Lab Scientist</option>
+                                <option>Admin</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Username</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Password</label>
+                            <input type="password" class="form-control" required>
+                        </div>
+                        <button type="submit" class="btn btn-success w-100"><a href="dashboard.html" class="text-white text-decoration-none">Add User</a></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="modal fade" id="logoutModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Logout</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Are you sure you want to log out?</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                    <a href="../index.html" class="btn btn-danger">Logout</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+<script src="../dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/all.js"></script>
+</html>

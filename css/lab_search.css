@@ -1,0 +1,36 @@
+body {
+    background-color: rgb(240, 240, 240);
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    padding: 10px;
+}
+
+.card {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 10px;
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+}
+
+.title {
+    font-weight: bold;
+    color: rgb(25, 25, 112);                
+}
+
+.btn-primary {
+    background-color: rgb(0, 102, 204);
+    border: none;
+}
+.btn-primary:hover {
+    background-color: rgb(0, 80, 180);
+}
+
+
+@media (max-width: 768px) {
+    .card {
+        padding: 15px;
+    }
+}

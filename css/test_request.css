@@ -1,0 +1,78 @@
+body {
+    background-color: rgb(248, 249, 250); 
+    font-family: Arial, sans-serif;
+}
+
+
+.back-button {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+}
+
+.back-button a {
+    text-decoration: none;
+    font-size: 18px;
+    color: rgb(0, 123, 255); 
+    font-weight: 600;
+}
+
+.back-button a:hover {
+    color: rgb(0, 86, 179); 
+}
+
+.container{
+    margin-top: 300px;
+}
+
+h2 {
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+.card {
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.card-header {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid rgb(221, 221, 221); /* Light Gray */
+}
+
+th {
+    background: rgb(0, 123, 255); /* Blue */
+    color: rgb(255, 255, 255); /* White */
+}
+
+.pending {
+    color: rgb(255, 0, 0); /* Red */
+    font-weight: 600;
+}
+
+.completed {
+    color: rgb(0, 128, 0); /* Green */
+    font-weight: 600;
+}
+
+/* Responsive Table */
+@media screen and (max-width: 768px) {
+    table {
+        font-size: 14px;
+    }
+    th, td {
+        padding: 8px;
+    }
+}

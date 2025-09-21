@@ -1,0 +1,19 @@
+body {
+    background-color: rgb(240, 240, 240);
+}
+
+.container{
+    margin-top: 100px;
+}
+
+.card {
+    max-width: 600px;
+    margin: auto;
+    border-radius: 8px;
+}
+
+.btn-primary {
+    background-color: rgb(33, 115, 202);
+    border-color: rgb(33, 115, 202);
+    width: 150px;
+}

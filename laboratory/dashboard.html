@@ -1,0 +1,108 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratory Department</title>
+    <link rel="stylesheet" href="../dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/lab_dashboard.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">Laboratory Dashboard</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" href="dashboard.html">
+                        <i class="fas fa-home"></i> Dashboard
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="lab_profile.html">
+                        <i class="fas fa-user"></i> Scientist Profile
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-danger" href="#" data-bs-toggle="modal" data-bs-target="#logoutModal">
+                        <i class="fas fa-sign-out-alt"></i> Logout
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<div class="container">
+    <div class="row g-3">
+
+        <div class="col-md-6">
+            <a href="test_request.html" class="text-decoration-none">
+                <div class="card p-3 shadow">
+                    <span class="fas fa-vial fs-2 text-primary"></span>
+                    <h5 class="mt-2">Test Requests</h5>
+                    <p class="text-muted">View pending and completed test requests.</p>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-md-6">
+            <a href="new_test.html" class="text-decoration-none">
+                <div class="card p-3 shadow">
+                    <span class="fas fa-file-medical fs-2 text-success"></span>
+                    <h5 class="mt-2">Add New Test Result</h5>
+                    <p class="text-muted">Upload and record new laboratory test results.</p>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-md-6">
+            <a href="prev_test.html" class="text-decoration-none">
+                <div class="card p-3 shadow">
+                    <span class="fas fa-history fs-2 text-warning"></span>
+                    <h5 class="mt-2">Previous Test Histories</h5>
+                    <p class="text-muted">Review past laboratory test records.</p>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-md-6">
+            <a href="patients_profile.html" class="text-decoration-none">
+                <div class="card p-3 shadow">
+                    <span class="fas fa-id-badge fs-2 text-info"></span>
+                    <h5 class="mt-2">Patient's Profile</h5>
+                    <p class="text-muted">View Patient's Details</p>
+                </div>
+            </a>
+        </div>
+
+    </div>
+
+    <div class="modal fade" id="logoutModal">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title" id="logoutModallabel"><span class="fas fa-sign-out-alt"></span>Logout</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+                    <p>Are you sure you want to logout?</p>
+                </div>
+
+                <div class="modal-footer">
+                    <button data-bs-dismiss="modal" class="btn btn-secondary">Cancel</button>
+                    <a href="../index.html" class="btn btn-danger">Yes</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+</body>
+<script src="../dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/all.js"></script>
+</html>

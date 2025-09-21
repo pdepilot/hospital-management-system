@@ -1,0 +1,117 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin</title>
+    <link rel="stylesheet" href="../dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/admin_dashboard.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Admin Panel</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#adminNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="adminNavbar">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" href="dashboard.html">Dashboard</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="profile.html">Profile</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-danger" href="#" data-bs-toggle="modal" data-bs-target="#logoutModal"><span class="fas fa-sign-out-alt"></span> Logout</a>
+          </li>
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container mt-4">
+    <h2 class="text-center mb-4">Admin Dashboard</h2>
+    <div class="row g-4">
+      
+      <div class="col-md-4">
+        <div class="card dashboard-card">
+          <div class="card-body text-center">
+            <span class="fas fa-users icon"></span>
+            <h5>User Management</h5>
+            <p>Manage hospital staff and users.</p>
+            <a href="management.html" class="btn btn-outline-primary">Manage Users</a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-md-4">
+        <div class="card dashboard-card">
+          <div class="card-body text-center">
+            <span class="fas fa-bed icon"></span>
+            <h5>Patient Records</h5>
+            <p>View patient details.</p>
+            <a href="records.html" class="btn btn-outline-primary">View Records</a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-md-4">
+        <div class="card dashboard-card">
+          <div class="card-body text-center">
+            <span class="fas fa-calendar-check icon"></span>
+            <h5>Appointments</h5>
+            <p>Manage scheduled appointments.</p>
+            <a href="appointment.html" class="btn btn-outline-primary">Manage Appointments</a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-md-4">
+        <div class="card dashboard-card">
+          <div class="card-body text-center">
+            <span class="fas fa-chart-line icon"></span>
+            <h5>Reports & Analytics</h5>
+            <p>View performance and activity reports.</p>
+            <a href="reports.html" class="btn btn-outline-primary">View Reports</a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-md-4">
+        <div class="card dashboard-card">
+          <div class="card-body text-center">
+            <span class="fas fa-history icon"></span>
+            <h5>System Logs</h5>
+            <p>Track system activities and logs.</p>
+            <a href="systems.html" class="btn btn-outline-primary">View Logs</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal fade" id="logoutModal">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title" id="logoutModallabel"><span class="fas fa-sign-out-alt"></span>Logout</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+                    <p>Are you sure you want to logout?</p>
+                </div>
+
+                <div class="modal-footer">
+                    <button data-bs-dismiss="modal" class="btn btn-secondary">Cancel</button>
+                    <a href="../index.html" class="btn btn-danger">Yes</a>
+                </div>
+            </div>
+        </div>
+    </div>
+      
+    </div>
+  </div>
+</body>
+<script src="../dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/all.js"></script>
+</html>

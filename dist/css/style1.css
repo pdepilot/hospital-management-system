@@ -1,0 +1,15 @@
+nav{
+    background-color: teal;
+}
+nav .navbar-brand img{
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+}
+nav .collapse .navbar-nav li .nav-link{
+    color: white;
+}
+nav .collapse .navbar-nav li .active{
+    color: gold;
+    font-weight: bold;
+}

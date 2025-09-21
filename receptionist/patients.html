@@ -1,0 +1,168 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient"s Details</title>
+    <link rel="stylesheet" href="../dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/patients.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="receptionist.html">Toria's Hospital System</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="receptionist.html"><span class="fas fa-home"></span> Dashboard</a></lspan>
+                    <li class="nav-item"><a class="nav-link" href="appointment.html"><span class="fas fa-calendar-check"></span> Appointments</a></lspan>
+                    <li class="nav-item"><a class="nav-link" href="patients.html"><span class="fas fa-users"></span> Patients</a></lspan>
+                    <li class="nav-item">
+                        <a class="nav-link text-danger" href="#" data-bs-toggle="modal" data-bs-target="#logoutModal"><span class="fas fa-sign-out-alt"></span> Logout</a></span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <div class="container mt-4 main">
+        <div class="card">
+            <div class="card-header bg-primary text-white">
+                <span class="fas fa-users"></span> Patient's Details
+            </div>
+            <div class="card-body">
+                <input type="text" class="search-input" placeholder="Search Patients...">
+                <table class="patients-table">
+                    <thead >
+                        <tr>
+                            <th>Patient's Name</th>
+                            <th>Age</th>
+                            <th>Gender</th>
+                            <th>Contact</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Sandra Iwu</td>
+                            <td>35</td>
+                            <td>Female</td>
+                            <td>09012345678</td>
+                            <td>
+                                <a href="view.html" class="btn btn-primary">View</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Stanley Durueke</td>
+                            <td>28</td>
+                            <td>Male</td>
+                            <td>09087654321</td>
+                            <td>
+                                <a href="view.html" class="btn btn-primary">View</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Anaeme ChiderA</td>
+                            <td>24</td>
+                            <td>Female</td>
+                            <td>08087656521</td>
+                            <td>
+                                <a href="view.html" class="btn btn-primary">View</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Chukukere Vanessa</td>
+                            <td>23</td>
+                            <td>Female</td>
+                            <td>0903354321</td>
+                            <td>
+                                <a href="view.html" class="btn btn-primary">View</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Chukukere Isabella</td>
+                            <td>25</td>
+                            <td>Female</td>
+                            <td>07082254321</td>
+                            <td>
+                                <a href="view.html" class="btn btn-primary">View</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Enwere Anita</td>
+                            <td>24</td>
+                            <td>Female</td>
+                            <td>08144654321</td>
+                            <td>
+                                <a href="view.html" class="btn btn-primary">View</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Uwakwe Chibuike</td>
+                            <td>28</td>
+                            <td>Male</td>
+                            <td>08134554321</td>
+                            <td>
+                                <a href="view.html" class="btn btn-primary">View</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Abioye Micah</td>
+                            <td>3</td>
+                            <td>Male</td>
+                            <td>08087654321</td>
+                            <td>
+                                <a href="view.html" class="btn btn-primary">View</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Nancy Isime</td>
+                            <td>28</td>
+                            <td>Female</td>
+                            <td>08134874321</td>
+                            <td>
+                                <a href="view.html" class="btn btn-primary">View</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Akunna Nwala</td>
+                            <td>32</td>
+                            <td>Female</td>
+                            <td>09087654321</td>
+                            <td>
+                                <a href="view.html" class="btn btn-primary">View</a>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <a href="newPatient.html" class="btn btn-success add">Add Patient</a>
+            </div>
+        </div>
+
+        <div class="modal fade" id="logoutModal">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title" id="logoutModallabel"><span class="fas fa-sign-out-alt"></span>Logout</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+    
+                    <div class="modal-body">
+                        <p>Are you sure you want to logout?</p>
+                    </div>
+    
+                    <div class="modal-footer">
+                        <button data-bs-dismiss="modal" class="btn btn-secondary">Cancel</button>
+                        <a href="../index.html" class="btn btn-danger">Yes</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</body>
+<script src="../dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/all.js"></script>
+</html>

@@ -1,0 +1,127 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/index.css">
+</head>
+
+<body>
+    <div class=" page rounded-4">   
+        <div class="first-line">
+            <span class="fa fa-hospital"></span> <span>Toria</span>
+        </div>
+        <div class="row">
+            <div class="col-md-4"></div>
+            <div class=" main rounded-5 col-md-4">
+                <div class=" col-md-12">
+
+                    <form action="" class="login" id="login">
+                        <div class="form-group mt-2">
+                            <label for="" class="fw-bold">Username</label>
+                            <input type="text" class="form-control mt-2" name="" id="uname" required>
+
+                        </div>
+                        <div class="form-group mt-3">
+                            <label for="" class="fw-bold">Password</label>
+                            <input type="password" class="form-control mt-2" name="" id="pwd" required>
+
+                        </div>
+
+                        <p id="msg"></p>
+                        <div class=" button d-flex justify-content-center mt-4">
+                            <button type="submit" class="btn" id="submit">Login</button>
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+            <div class="col-md-4"></div>
+        </div>
+    </div>
+</body>
+<script>
+    let login = document.getElementById('login')
+    login.addEventListener('submit', function(e){
+        e.preventDefault()
+
+        let uname = document.getElementById('uname').value
+        let pwd = document.getElementById('pwd').value
+        let msg = document.getElementById('msg')
+        let submit = document.getElementById('submit')
+
+        submit.innerHTML = 'processing'
+        submit.disabled = true
+
+        if(uname.indexOf('ns') == 0){
+            msg.innerHTML = 'login successful'
+            msg.style.color = 'green'
+            submit.innerHTML = 'submit'
+            submit.disabled = false
+
+            setTimeout(() => {
+                window.location.href = 'nurses/dashboard.html'
+            }, 2000) 
+            return false
+        }else if(uname.indexOf('rep') == 0){
+            msg.innerHTML = 'login successful'
+            msg.style.color = 'green'
+            submit.innerHTML = 'submit'
+            submit.disabled = false
+
+            setTimeout(() => {
+                window.location.href = 'receptionist/receptionist.html'
+            }, 2000)
+            return false
+        }else if(uname.indexOf('dr') == 0){
+            msg.innerHTML = 'login successful'
+            msg.style.color = 'green'
+            submit.innerHTML = 'submit'
+            submit.disabled = false
+
+            setTimeout(() => {
+                window.location.href = 'doctors/dr_search.html'
+            }, 2000)
+            return false
+        }else if(uname.indexOf('mls') == 0){
+            msg.innerHTML = 'login successful'
+            msg.style.color = 'green'
+            submit.innerHTML = 'submit'
+            submit.disabled = false
+
+            setTimeout(() => {
+                window.location.href = 'laboratory/lab_search.html'
+            }, 2000)
+            return false
+        }
+        else if(uname.indexOf('admin') == 0){
+            msg.innerHTML = 'login successful'
+            msg.style.color = 'green'
+            submit.innerHTML = 'submit'
+            submit.disabled = false
+
+            setTimeout(() => {
+                window.location.href = 'admin/dashboard.html'
+            }, 2000)
+            return false
+        }
+
+        msg.innerHTML = 'invalid user'
+        msg.style.color = 'red'
+        submit.innerHTML = 'submit'
+        submit.disabled = false
+
+        setTimeout(() => {
+            msg.innerHTML = ''
+        }, 3000)
+
+    })
+
+
+</script>
+<script src="../dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/all.js"></script>
+
+</html>

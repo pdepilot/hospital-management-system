@@ -1,0 +1,36 @@
+body {
+    background-color: whitesmoke;
+}
+
+.navbar-nav .nav-link.active {
+    background-color: rgb(50, 150, 250);
+    border-radius: 5px;
+    color: white ;
+}
+
+.navbar {
+    position: fixed;
+    /* padding: 15px; */
+}
+
+
+.table {
+    background-color: whitesmoke;
+    border-radius: 5px;
+}
+
+.btn {
+    border-radius: 5px;
+}
+
+input.form-control {
+    border-radius: 5px;
+}
+
+.container{
+    margin-top: 150px;
+}
+
+#logoutModal{
+    margin-top: 90px;
+}

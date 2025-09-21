@@ -1,0 +1,66 @@
+body {
+    background-color: rgb(240, 240, 240);
+    font-family: Arial, sans-serif;
+}
+
+
+.back-btn {
+    display: inline-block;
+    color: rgb(30, 144, 255);
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 16px;
+}
+.back-btn:hover {
+    text-decoration: underline;
+}
+
+
+.card {
+    border-radius: 10px;
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+}
+
+
+.title {
+    font-weight: bold;
+    color: rgb(25, 25, 112);
+    text-align: center;
+}
+
+
+h5, h6 {
+    color: rgb(0, 102, 204);
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+
+.patient-info, .test-details, .test-result, .clinical-significance {
+    background-color: rgb(245, 245, 245);
+    padding: 15px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+
+.badge {
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.completed {
+    background-color: rgb(34, 139, 34);
+    color: white;
+}
+
+
+@media (max-width: 768px) {
+    .card {
+        padding: 15px;
+    }
+    .back-btn {
+        font-size: 14px;
+    }
+}

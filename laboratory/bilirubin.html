@@ -1,0 +1,58 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient's Result</title>
+    <link rel="stylesheet" href="../dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/view_result.css">
+</head>
+<body>
+    <div class="container mt-3">
+        <a href="prev_test.html" class="back-btn">
+            <span class="fas fa-arrow-left"></span> Back to Previous Tests
+        </a>
+    </div>
+
+    <div class="container mt-4">
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <div class="card p-4 shadow">
+                    <h3 class="text-center title">Patient Test Result</h3>
+
+                    <div class="patient-info mt-3">
+                        <h5>Patient Information</h5>
+                        <p><b>Name:</b> Enwere Chidera</p>
+                        <p><b>Patient ID:</b> PT-001</p>
+                        <p><b>Age:</b> 35</p>
+                        <p><b>Gender:</b> Male</p>
+                    </div>
+
+                    <div class="test-details mt-3">
+                        <h5>Test Information</h5>
+                        <p><b>Test Type:</b> Serum Bilirubin</p>
+                        <p><b>Date Conducted:</b> 2025-02-15</p>
+                        <p><b>Status:</b> <span class="badge completed">Completed</span></p>
+                    </div>
+                 
+                    <div class="test-result mt-3">
+                        <h5>Serum Bilirubin</h5>
+                        <p><b>Total Bilirubin:</b> 0.8 mg/dL (Normal)</p>
+                        <p><b>Direct Bilirubin:</b> 0.2 mg/dL (Normal)</p>
+                        <p><b>Indirect Bilirubin:</b> 0.6 mg/dL (Normal)</p>
+                    </div>
+
+                    <!-- Clinical Significance for Serum Bilirubin -->
+                    <div class="clinical-significance mt-3">
+                        <h6>Clinical Significance</h6>
+                        <p>Normal bilirubin levels suggest *proper liver function* and *no signs of jaundice or hemolytic disorders*.</p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+<script src="../dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/all.js"></script>
+</html>

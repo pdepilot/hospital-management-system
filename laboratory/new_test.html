@@ -1,0 +1,58 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratory</title>
+    <link rel="stylesheet" href="../dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/new_test.css">
+</head>
+<body>
+    
+<div class="container mt-2">
+    <a href="dashboard.html" class="text-decoration-none text-primary">
+        <span class="fas fa-arrow-left"></span> Back to Dashboard
+    </a>
+</div>
+
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card p-4 shadow">
+                <h3 class="text-center text-primary">Add New Test Result</h3>
+                <form>
+                    <div class="mb-3">
+                        <label class="form-label">Patient Name</label>
+                        <input type="text" class="form-control" placeholder="Enter patient name" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Patient ID</label>
+                        <input type="text" class="form-control" placeholder="Enter patient ID" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Select Test Type</label>
+                        <select class="form-control" required>
+                            <option value="">-- Select Test --</option>
+                            <option>Blood Test</option>
+                            <option>Urinalysis</option>
+                            <option>Liver Function Test</option>
+                            <option>Thyroid Test</option>
+                            <option>Kidney Function Test</option>
+                            <option>PCV</option>
+                        </select>
+                    </div>
+
+                    <div class="text-center">
+                        <a href="dashboard.html" class="text-decoration-none text-white btn btn-success w-100">Submit</a>  
+                    </div>
+                </form>
+
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+<script src="../dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/all.js"></script>
+</html>

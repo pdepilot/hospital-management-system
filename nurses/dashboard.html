@@ -1,0 +1,105 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nurse's Dashboard</title>
+</head>
+<link rel="stylesheet" href="../dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="../css/dashboard.css">
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Nurse Panel</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="dashboard.html"><span class="fas fa-tachometer-alt"></span> Dashboard</a></li>
+                    <li class="nav-item"><a class="nav-link" href="nurse_profile.html"><span class="fas fa-user-nurse"></span> Profile</a></li>
+                    <li class="nav-item"><a class="nav-link text-danger" href="#" data-bs-toggle="modal" data-bs-target="#logoutModal"><span class="fas fa-sign-out-alt"></span> Logout</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid mt-4">
+        <div class="row">
+            <div class="col-md-11">
+                <h2 class="mb-3">Nurse Dashboard</h2>
+
+                <div class="dashboard-cards">
+                    <div class="card bg-info">
+                        <h5> Assigned Patients</h5>
+                        <p>12 Active</p>
+                    </div>
+                    <div class="card bg-info">
+                        <h5>Upcoming Shifts</h5>
+                        <p>Next Shift: 8 AM - 2 PM</p>
+                    </div>
+                    <div class="card bg-info">
+                        <h5> Medications Administered</h5>
+                        <p>5 Today</p>
+                    </div>
+                </div>
+
+                <div class="table-container">
+                    <h5> Assigned Patients</h5>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th></th>
+                                <th>Patient Name</th>
+                                <th>Condition</th>
+                                <th>Last Checkup</th>
+                                <th>View Details</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>Chidera Anaeme</td>
+                                <td>Fever</td>
+                                <td>Yesterday</td>
+                                <td><a href="dashboard2.html" class="btn btn-primary">view data</a></td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>Enwere Jude</td>
+                                <td>Hypertension</td>
+                                <td>Today</td>
+                                <td><a href="dashboard2.html" class="btn btn-primary">view data</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="logoutModal">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title" id="logoutModallabel"><span class="fas fa-sign-out-alt"></span>Logout</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+                    <p>Are you sure you want to logout?</p>
+                </div>
+
+                <div class="modal-footer">
+                    <button data-bs-dismiss="modal" class="btn btn-secondary">Cancel</button>
+                    <a href="../index.html" class="btn btn-danger">Yes</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+</body>
+<script src="../dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/all.js"></script>
+</html>

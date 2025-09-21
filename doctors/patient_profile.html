@@ -1,0 +1,106 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Patient</title>
+    <link rel="stylesheet" href="../dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/view.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="dashboard.html">Doctor's Dashboard</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="dashboard.html">Dashboard</a></li>
+                    <li class="nav-item"><a class="nav-link" href="doctors_profile.html">Profile</a></li>
+                    <li class="nav-item"><a class="nav-link" href="doctors's app.html">Appointments</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Lab Requests</a></li>
+                    <li class="nav-item"><a class="nav-link text-danger" href="#" data-bs-toggle="modal" data-bs-target="#logoutModal">Logout</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+
+    <div class="container main">
+        <div class="card main">
+        <div class="card-header bg-primary text-white">
+            <h4>Patient Details</h4>
+        </div>
+        <div class="card-body">
+            <div class="row">
+            <div class="col-md-4">
+                <h6>Patient ID:</h6>
+                <p>123456</p>
+            </div>
+            <div class="col-md-4">
+                <h6>Name:</h6>
+                <p>Sandra Iwu</p>
+            </div>
+            <div class="col-md-4">
+                <h6> Age:</h6>
+                <p>35</p>
+            </div>
+            </div>
+
+            <div class="row">
+            <div class="col-md-4">
+                <h6>Gender:</h6>
+                <p>Male</p>
+            </div>
+            <div class="col-md-4">
+                <h6>Contact:</h6>
+                <p>09012345678</p>
+            </div>
+            <div class="col-md-4">
+                <h6>Address:</h6>
+                <p>Owerri, Imo State</p>
+            </div>
+            </div>
+            <hr>
+            <h5 class="text-primary"><span class="fas fa-notes-medical"></span> Medical Information</h5>
+            <div class="row">
+            <div class="col-md-6">
+                <h6> Symptoms:</h6>
+                <ul>
+                <li>Fever</li>
+                <li>Cough</li>
+                <li>Body Weakness</li>
+                </ul>
+            </div>
+            <div class="col-md-6">
+                <h6> Diagnosis:</h6>
+                <p>Malaria</p>
+            </div>
+            </div>
+
+            <div class="row">
+            <div class="col-md-6">
+                <h6>Prescribed Medications:</h6>
+                <ul>
+                <li>Paracetamol</li>
+                <li>Artemether</li>
+                <li>Vitamin C</li>
+                </ul>
+            </div>
+            <!-- <div class="col-md-6">
+                <h6>Attending Physician:</h6>
+                <p>Dr. Chika</p>
+            </div> -->
+            </div>
+
+            <div class="mt-3">
+            <a href="dashboard.html" class="btn btn-secondary"><span class="fas fa-arrow-left"></span> Back</a>
+            </div>
+        </div>
+        </div>
+  </div>
+
+</body>
+<script src="../dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/all.js"></script>
+</html>
